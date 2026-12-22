@@ -1,9 +1,14 @@
-## Hi there 👋
+# Frontend Engineer | Software Engineering Student
 
+I build thoughtful digital products at the intersection of **systems, culture, and human behavior**.
 
-**laronel/laronel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Originally from Angola, based in Portugal.
 
-Here are some ideas to get you started:
+Currently building:
+- **Zyntra Core** — Understanding complex systems.
+- **KimbaLex** — Preserving African languages through technology.
+- **LockCycle** — Designing better financial habits.
 
+I value clarity, intentional engineering design, and technology that serves people.
 
-
+Interested in frontend engineering · Software Engineering · Systems Thinking · Software Architecture 
