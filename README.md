@@ -8,7 +8,7 @@
   **Interests:** Frontend Engineering · Software Engineering · Systems Thinking · Software Architecture
 
 <details>
-  <sumary><strong>Currently building</strong></sumary>
+  <summary><strong>Currently building</strong></summary>
   <ul>
     <li><strong>Personal Portfolio</strong> — Making complex systems easier to understand.</li>
   </ul>
