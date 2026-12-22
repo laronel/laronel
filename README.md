@@ -1,4 +1,4 @@
-<h2 style="text-align: center;">Frontend Engineer · Software Engineering Student</h2>
+<h2 align="center;">Frontend Engineer · Software Engineering Student</h2>
 
 I build thoughtful digital products at the intersection of **systems, culture, and human behavior**.
 
