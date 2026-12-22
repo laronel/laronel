@@ -1,6 +1,9 @@
-<h2 align="center;">Frontend Engineer · Software Engineering Student</h2>
+<div align="center">
+  # Frontend Engineer · Software Engineering Student
+  I build thoughtful digital products at the intersection of **systems, culture, and human behavior**.
+</div>
 
-I build thoughtful digital products at the intersection of **systems, culture, and human behavior**.
+
 
 ### Currently building
 
